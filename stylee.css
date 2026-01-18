@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("fto.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h1{
+    text-align: center;
+    color: rgb(241, 234, 239);
+    font-size: 50px;
+}
+h2{
+    color: rgb(226, 197, 197);
+    text-align: center;
+    font-size: 30
+    px;
+}
+h3{
+    text-align: center;
+    color: rgb(233, 241, 241);
+}
+p{
+    text-align: center;
+    color: white;
+}
+form{
+    background-color: rgb(167, 155, 181);
+    padding: 20px;
+    max-width: 300px;
+    margin: auto;
+    border-radius:50px;
+}
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    color: rgb(8, 4, 21);
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+background-color:rgb(86, 74, 115);
+color: white;
+}
+#pesan{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+ul{
+    background-color: azure;
+    padding: 15px;
+    max-width: 500px;
+    margin: auto;
+}
